@@ -95,13 +95,12 @@ nav a:hover {
   border-radius: 8px;
 }
 
-.gambar {
-  background-color: #999999;
-  color: white;
+.produk img {
+  width: 100%;
   height: 160px;
-  line-height: 160px;
+  object-fit: contain;
+  background-color: white;
   margin-bottom: 10px;
-  border-radius: 5px;
 }
 
 .produk h3 {
