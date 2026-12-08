@@ -15,8 +15,8 @@ body {
 /* Tombol */
 .tombol {
   display: inline-block;
-  background-color: #f2b01e;
-  color: #14342b;
+  background-color: #6cc417;
+  color: #111111;
   padding: 10px 20px;
   text-decoration: none;
   font-weight: bold;
@@ -24,12 +24,12 @@ body {
 }
 
 .tombol:hover {
-  background-color: #d99a0f;
+  background-color: #57a312;
 }
 
 /* Header */
 header {
-  background-color: #14342b;
+  background-color: #111111;
   color: white;
   display: flex;
   justify-content: space-between;
@@ -48,12 +48,12 @@ nav a {
 }
 
 nav a:hover {
-  color: #f2b01e;
+  color: #6cc417;
 }
 
 /* Banner */
 .banner {
-  background-color: #2f6b57;
+  background-color: #222222;
   color: white;
   text-align: center;
   padding: 80px 20px;
@@ -116,12 +116,12 @@ nav a:hover {
 .harga {
   font-weight: bold;
   font-size: 18px !important;
-  color: #14342b;
+  color: #111111;
 }
 
 /* Footer */
 footer {
-  background-color: #14342b;
+  background-color: #111111;
   color: white;
   text-align: center;
   padding: 40px 20px;
